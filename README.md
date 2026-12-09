@@ -6,6 +6,8 @@
 
 **Discover Egypt beyond the postcard.**
 
+📁 **All project files are in our Google Drive folder:** [Open the Drive folder](https://drive.google.com/drive/folders/1o_RY1P92wvFBxedf_In0BwBm8ghbVXio?usp=sharing)
+
 Going Out is our final project for the DEPI Digital Marketing track. We built the full marketing plan for a domestic tourism app that helps Egyptians and visitors explore *all* of Egypt, not just the same five famous cities, and we ran a 3-week pre-launch teaser campaign for it.
 
 ---
@@ -160,7 +162,7 @@ In [`Milestone_3/`](Milestone_3):
 
 ### The whole campaign
 
-- [`All visuals/`](All%20visuals): the photos, carousels and videos we posted, including the mascot, the paid ad cartoon, Dahab, Planning a trip and the Giza teaser
+- [`All visuals/`](All%20visuals): the photos, carousels and videos we posted, including the mascot, the paid ads, Dahab, Planning a trip and the Giza teaser
 - [`All posts screenshots and the analysis/`](All%20posts%20screenshots%20and%20the%20analysis): screenshots of the first posts (Nov 18), TikTok Studio insights for each video, the Facebook dashboard, and the Ads Manager results for both paid ads (Dec 2)
 - [`captions of all posts.docx`](captions%20of%20all%20posts.docx): the captions as we posted them
 
